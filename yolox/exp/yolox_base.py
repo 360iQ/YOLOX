@@ -32,7 +32,7 @@ class Exp(BaseExp):
         self.act: Literal["silu", "relu"] = "silu"
         # IoU loss type. One of "iou" (standard intersection over union), "giou" (generalized-iou),
         # "diou" (distance-iou) or "ciou" (complete-iou). Based on: https://arxiv.org/pdf/1911.08287.pdf
-        self.iou_loss_type: Literal["iou", "silu", "diou", "ciou", "giou"] = "iou"
+        self.iou_loss_type: Literal["iou", "diou", "ciou", "giou"] = "iou"
 
         # ---------------- dataloader config ---------------- #
         # set worker to 4 for shorter dataloader init time
